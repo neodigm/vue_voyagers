@@ -115,7 +115,7 @@
     "sass-loader": "^10.0.3",
     "semver": "^7.3.2",
     "shelljs": "^0.8.5",
-    "socket.io": "^2.3.0",
+    "socket.io": "^4.8.4",
     "style-loader": "^2.0.0",
     "styled-components": "^5.2.0",
     "superagent": "^6.1.0",
